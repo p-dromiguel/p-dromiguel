@@ -1,4 +1,4 @@
-# Olá, eu sou o Pedro Miguel 👋
+# Olá, eu sou o Pedro Miguel!
 
 Estudante de **Sistemas de Informação** no UniFOA (4º período) com experiência em projetos fullstack e automação.
 
