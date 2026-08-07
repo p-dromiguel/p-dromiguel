@@ -1,8 +1,8 @@
 # Pedro Miguel
 
-Desenvolvedor de sistemas e integrações. Sistemas de Informação no UniFOA — 5º período, conclusão em 2028.1.
+**Desenvolvedor num escritório de advocacia.** Construí e mantenho o sistema interno: do contrato assinado à assinatura eletrônica, cobrança, comissões e pós-venda. Em produção, uso diário, cinco perfis com controle de acesso por papel.
 
-Construo e mantenho o sistema que roda a operação de um escritório de advocacia: do contrato à assinatura eletrônica, cobrança, comissões e pós-venda. Em produção, uso diário, cinco perfis de usuário com controle de acesso por papel.
+Sistemas de Informação no UniFOA — 5º período, conclusão em 2028.1.
 
 **→ [p-dromiguel.github.io](https://p-dromiguel.github.io/)** — o portfólio completo, com o que foi medido e quando.
 
