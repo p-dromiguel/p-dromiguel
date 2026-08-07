@@ -1,50 +1,52 @@
-# Olá, eu sou o Pedro Miguel!
+# Pedro Miguel
 
-Estudante de **Sistemas de Informação** no UniFOA (4º período) com experiência em projetos fullstack e automação.
+Desenvolvedor de sistemas e integrações. Sistemas de Informação no UniFOA — 5º período, conclusão em 2028.1.
 
----
+Construo e mantenho o sistema que roda a operação de um escritório de advocacia: do contrato à assinatura eletrônica, cobrança, comissões e pós-venda. Em produção, uso diário, cinco perfis de usuário com controle de acesso por papel.
 
-## 🛠️ Stack
-
-**Back-end & Runtime**
-
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=flat&logo=express&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-
-**Banco de Dados**
-
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
-![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat&logo=prisma&logoColor=white)
-
-**Front-end**
-
-![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
-
-**Ferramentas**
-
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
-![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat&logo=n8n&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat&logo=postman&logoColor=white)
+**→ [p-dromiguel.github.io](https://p-dromiguel.github.io/)** — o portfólio completo, com o que foi medido e quando.
 
 ---
 
-## 🚀 Projetos
+## O que eu faço
 
-### [íbis](https://github.com/p-dromiguel/ibis-app)
-App pra guardar frases que te marcam — com reflexão, contexto e revisitas. Stack completa: React + Node.js + PostgreSQL + Prisma + JWT.
+Trabalho na fronteira entre sistemas, onde a documentação diz uma coisa e a API devolve outra.
 
-### Obra Integrada
-Sistema de gerenciamento de obras desenvolvido em equipe na faculdade. `React` `Node.js` `PostgreSQL`
+- **518 commits em 4 meses** · 67 módulos de serviço · 26 grupos de rota · 25 arquivos de teste
+- **8 integrações em produção** — Asaas, ZapSign, Google Drive, Kommo, ADVBOX, Meta Ads, OpenAI, Discord
+- Regra de negócio como **função pura, sem I/O** — a régua inteira é testável dia a dia, isolada
+- Deploy e operação: Docker Swarm + Traefik em VPS, migrações idempotentes
+
+Um exemplo do tipo de trabalho: precisei saber se os processos tinham andamento no tribunal, chamei o endpoint, recebi `200` com lista vazia e concluí que não havia nenhum. O caminho não existia — e a API responde `200`, não `404`. No caminho certo havia **23 movimentações**. Virou método: hoje sempre comparo o tamanho da lista com o total que a própria API declara, e documento cada armadilha medida.
 
 ---
 
-## 📫 Contato
+## Projetos
+
+**[Portfólio](https://p-dromiguel.github.io/)** — cinco registros do que construí, cada um com a decisão que tomei e o número que provei. Página estática, sem dependência externa.
+
+**Obra Integrada** — sistema de gestão de obras, sete pessoas, fluxo com branches e pull requests. **55 dos 137 commits**, segundo maior contribuidor. Projetei e implementei o RBAC de ponta a ponta e modelei 33 entidades com Prisma sobre PostgreSQL.
+`React 19` `Vite` `Tailwind` `Node/Express` `Prisma` `PostgreSQL`
+
+**[íbis](https://github.com/p-dromiguel/ibis-app)** — app para guardar frases que marcam, com reflexão, contexto e revisitas.
+`React` `Node.js` `PostgreSQL` `Prisma` `JWT`
+
+---
+
+## Stack
+
+| | |
+|---|---|
+| **Backend** | Node.js · Express · PostgreSQL (`pg` e Prisma) · SQL · Python · REST · webhooks |
+| **Segurança** | JWT · bcrypt · TOTP/2FA · RBAC · helmet · rate limiting |
+| **Frontend** | JavaScript · React · Next.js · Vite · Tailwind · shadcn/ui · PWA |
+| **Infra** | Docker · Docker Swarm · Traefik · VPS · Git · n8n |
+
+---
+
+## Contato
+
+Barra Mansa/RJ — **aberto a vagas remotas**, backend ou full stack.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pedro-miguel-dos-santos-silva-7aab97388/)
 [![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:pedromiguel.santos.dev@gmail.com)
-
-*Barra Mansa – RJ · Aberto a oportunidades de estágio*
