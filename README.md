@@ -33,6 +33,9 @@ O caminho certo estava documentado; eu tinha consultado um resumo interno em vez
 **[advbox-client](https://github.com/p-dromiguel/advbox-client)** — cliente Node para a API do ADVBOX que trata o comportamento não documentado. Zero dependências, 28 testes sem rede. MIT.
 `Node.js` `sem dependências` `node:test`
 
+**[datajud-auditoria](https://github.com/p-dromiguel/datajud-auditoria)** — auditoria reproduzível da base pública do Judiciário (DataJud/CNJ), 74 milhões de processos. Achei duas coisas: a API devolve número errado sem dar erro quando a data é escrita no formato usual — o TJMG responde `0` para 2.492.344 processos reais de 2022 — e tribunais registram metades diferentes do encerramento, o que zera um tribunal inteiro na contagem de baixas. Script de 180 linhas, sem dependência externa.
+`Python` `Elasticsearch` `dados abertos`
+
 **[íbis](https://github.com/p-dromiguel/ibis-app)** — app para guardar frases que marcam, com reflexão, contexto e revisitas.
 `React` `Node.js` `PostgreSQL` `Prisma` `JWT`
 
